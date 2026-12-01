@@ -1,0 +1,6 @@
+{
+  "name": "UNES Universidade",
+  "description": "Portal institucional e sistema acadêmico da UNES Universidade — Ensino superior em Tecnologia da Informação em Betim, Minas Gerais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
